@@ -1,5 +1,11 @@
 Welcome to the sf-demo wiki!
 
+## Misc resources
+
+Trailhead: https://trailhead.salesforce.com/en/home
+
+SFDX Quickstart: https://trailhead.salesforce.com/content/learn/projects/quick-start-salesforce-dx
+
 # Outline for new developers:
 
 ### Setting up
